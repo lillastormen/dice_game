@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <title>Socket.IO Dice Game</title>
+</head>
+<body>
+    <main class="container">
+        <h1>Socket.IO Dice Game</h1>
+
+        <section class="card">
+            <h2>User</h2>
+            <label for="name">Name: </label>
+            <input id="name" type="text" placeholder="Enter your name..."/>
+        </section>
+
+        <section class="card">
+            <h2>Dice roll</h2>
+            <button id="rollBtn">Throw dice</button>
+            <p id="currentTotal">Total score: 0</p>
+
+            <h3>History</h3>
+            <ul id="diceList"></ul>
+        </section>
+
+        <section class="card">
+            <h2>Comments</h2>
+            <div class="comment-form">
+                <input id="commentInput" type="text" placeholder="Write a comment..."/>
+                <button id="sendCommentBtn">Send comment</button>
+            </div>
+
+            <ul id="commentList"></ul>
+        </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
